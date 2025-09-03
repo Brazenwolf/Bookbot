@@ -8,7 +8,9 @@ def main():
     book = get_book_text(filepath)
     from stats import word_count
     count = word_count(book)
-    print(f"{count} words found in the document")
+    from stats import count_characters
+    character_totals = count_characters(book)
+    print(f"{count} words found in the document", character_totals)
 
 
 
