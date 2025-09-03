@@ -12,3 +12,17 @@ def count_characters(book_text):
         else:
             characters[ch] = 1
     return characters
+
+def sort_on(items):
+    return items["num"]
+
+def character_dicts(characters):
+    listed_dicts = []
+    for x , y in characters.items():
+        if x.isalpha():
+            listed_dicts.append({"char" : x , "num": y})
+    listed_dicts.sort(reverse=True, key=sort_on)
+    return listed_dicts
+
+
+            

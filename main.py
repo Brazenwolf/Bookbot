@@ -9,8 +9,19 @@ def main():
     from stats import word_count
     count = word_count(book)
     from stats import count_characters
+    from stats import character_dicts
     character_totals = count_characters(book)
-    print(f"{count} words found in the document", character_totals)
+    sorted_dicts = character_dicts(character_totals)
+    print("============ BOOKBOT ============")
+    print("Analyzing book found at books/frankenstein.txt...")
+    print("----------- Word Count ----------")
+    print(f"Found {count} total words" )
+    print("--------- Character Count -------")
+    for item in sorted_dicts:
+        char = item["char"]
+        num = item["num"]
+        print(f"{char}: {num}")
+    print("============= END ===============")    
 
 
 
